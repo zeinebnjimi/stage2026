@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Connexion</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Smart User Management</h1>
+
+</header>
+
+
+
+<section class="login">
+
+
+<h2>Se connecter</h2>
+
+
+<label>Email :</label>
+
+<input
+    type="email"
+    id="email"
+    list="emailHistory"
+    placeholder="Email"
+    autocomplete="off"
+>
+
+<datalist id="emailHistory"></datalist>
+
+
+
+<label>Mot de passe :</label>
+
+<input 
+type="password"
+id="password"
+placeholder="Votre mot de passe"
+>
+
+
+
+<button onclick="login()">
+Se connecter
+</button>
+<button onclick="forgotPassword()">
+Mot de passe oublié ?
+</button>
+
+
+<p id="error"></p>
+
+
+
+<a href="#">
+Mot de passe oublié ?
+</a>
+
+
+
+<br><br>
+
+
+
+<button onclick="goRegister()">
+
+   S'inscrire
+
+</button>
+
+
+
+</section>
+
+
+
+<script src="js/login.js"></script>
+
+
+</body>
+
+
+</html>

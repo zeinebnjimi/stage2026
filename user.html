@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Mon espace utilisateur</title>
+
+<link rel="stylesheet" href="css/user.css">
+
+</head>
+
+
+<body>
+
+
+<h1>Mon espace utilisateur</h1>
+
+
+<section class="profile">
+
+
+<label>Nom :</label>
+<input id="nom" type="text">
+
+
+<label>Prénom :</label>
+<input id="prenom" type="text">
+
+
+<label>Email :</label>
+<input id="email" type="email">
+
+
+<label>Date de naissance :</label>
+<input id="dateNaissance" type="date">
+
+
+<label>Sexe :</label>
+<select id="sexe">
+
+<option>Homme</option>
+<option>Femme</option>
+<option>Autre</option>
+
+</select>
+
+
+<label>Etablissement :</label>
+<input id="etablissement" type="text">
+
+
+<label>Spécialité :</label>
+<input id="specialite" type="text">
+
+
+<label>Rôle :</label>
+<input id="role" type="text" disabled>
+
+
+
+<button onclick="modifierProfil()">
+Enregistrer les modifications
+</button>
+
+
+<p id="message"></p>
+
+
+</section>
+
+
+<script src="js/user.js"></script>
+
+<div id="chatbot-container"></div>
+
+<script src="js/chatbot.js"></script>
+
+</body>
+</html>

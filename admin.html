@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Administration - Gestion des utilisateurs</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+
+<body>
+
+<header>
+    <h1>Administration</h1>
+    <p>Gestion des utilisateurs du système</p>
+</header>
+
+
+<main>
+
+<section class="form-container">
+
+<h2>Ajouter un utilisateur</h2>
+
+<form id="userForm">
+
+<input type="text" id="nom" placeholder="Nom">
+
+<input type="text" id="prenom" placeholder="Prénom">
+
+<input type="email" id="email" placeholder="Email">
+
+
+<label>Date de naissance :</label>
+<input type="date" id="dateNaissance">
+
+
+<label>Sexe :</label>
+<select id="sexe">
+    <option value="">Choisir</option>
+    <option value="Homme">Homme</option>
+    <option value="Femme">Femme</option>
+    <option value="Autre">Autre</option>
+</select>
+
+
+<label>Etablissement :</label>
+<input 
+type="text" 
+id="etablissement" 
+placeholder="Votre établissement">
+
+
+<label>Spécialité :</label>
+<input 
+type="text" 
+id="specialite" 
+placeholder="Votre spécialité ou métier">
+<label>Téléphone :</label>
+<input
+    type="tel"
+    id="telephone"
+    placeholder="Numéro de téléphone"
+>
+<label>Mot de passe :</label>
+<input type="password" id="password" placeholder="Mot de passe">
+<label>Rôle :</label>
+
+<select id="role">
+
+<option value="Utilisateur">Utilisateur</option>
+<option value="Admin">Admin</option>
+
+</select>
+
+
+<button type="submit">
+Ajouter utilisateur
+</button>
+
+
+</form>
+
+</section>
+
+
+
+<section class="table-container">
+
+
+<h2>Liste des utilisateurs</h2>
+
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Nom</th>
+<th>Prénom</th>
+<th>Email</th>
+<th>Date naissance</th>
+<th>Sexe</th>
+<th>Etablissement</th>
+<th>Spécialité</th>
+<th>Rôle</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="userTable">
+
+</tbody>
+
+
+</table>
+
+
+</section>
+
+
+</main>
+
+
+<div id="chatbot-container"></div>
+<script src="js/admin.js"></script>
+
+<script src="js/chatbot.js"></script>
+</body>
+
+</html>

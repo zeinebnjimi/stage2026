@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Inscription</title>
+
+<link rel="stylesheet" href="css/login.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>Créer un compte</h1>
+
+</header>
+
+
+
+<section class="register">
+
+
+<form id="registerForm">
+
+
+<label>Nom :</label>
+
+<input type="text" id="nom" placeholder="Nom">
+
+
+
+<label>Prénom :</label>
+
+<input type="text" id="prenom" placeholder="Prénom">
+
+
+
+<label>Email :</label>
+
+<input type="email" id="email" placeholder="Email">
+
+
+
+<label>Téléphone :</label>
+
+<input type="tel" id="telephone" placeholder="Numéro téléphone">
+
+
+
+<label>Date de naissance :</label>
+
+<input type="date" id="dateNaissance">
+
+
+
+<label>Sexe :</label>
+
+<select id="sexe">
+
+<option value="">Choisir</option>
+<option value="Homme">Homme</option>
+<option value="Femme">Femme</option>
+<option value="Autre">Autre</option>
+
+</select>
+
+
+
+<label>Etablissement :</label>
+
+<select id="etablissement">
+
+<option value="">Choisir</option>
+<option>Université Tunis El Manar</option>
+<option>Université Carthage</option>
+<option>Université Sfax</option>
+<option>Université Monastir</option>
+
+</select>
+
+
+
+<label>Spécialité :</label>
+
+<select id="specialite">
+
+<option value="">Choisir</option>
+<option>Système Embarqué et IoT</option>
+<option>Intelligence Artificielle</option>
+<option>Développement Web</option>
+<option>Cybersécurité</option>
+<option>Réseaux</option>
+
+</select>
+
+
+
+<label>Mot de passe :</label>
+
+<input 
+type="password" 
+id="password"
+placeholder="Mot de passe"
+>
+
+
+
+<label>Confirmer mot de passe :</label>
+
+<input 
+type="password" 
+id="confirmPassword"
+placeholder="Confirmer mot de passe"
+>
+
+
+
+<button type="submit">
+
+Créer mon compte
+
+</button>
+
+
+
+<p id="error"></p>
+
+
+
+</form>
+
+
+
+</section>
+
+
+
+<script src="js/register.js"></script>
+
+
+</body>
+
+</html>

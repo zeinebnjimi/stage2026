@@ -1,0 +1,205 @@
+#chatbot-icon{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:#333;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+
+    z-index:1000;
+
+}
+
+
+
+#chatbot-box{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:100px;
+
+    width:350px;
+
+    height:450px;
+
+    background:white;
+
+    border-radius:15px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+
+    display:none;
+
+    flex-direction:column;
+
+    overflow:hidden;
+
+    z-index:1000;
+
+}
+
+
+.chatbot-header{
+
+    background:#333;
+
+    color:white;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.chatbot-header button{
+
+    background:none;
+
+    border:none;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+
+/* Zone messages */
+
+#messages{
+
+    flex:1;
+
+    padding:10px;
+
+    overflow-y:auto;
+
+}
+
+
+
+/* Message utilisateur */
+
+.user-message{
+
+    background:#d8ecff;
+
+    padding:8px;
+
+    margin:8px;
+
+    border-radius:10px;
+
+    text-align:right;
+
+}
+
+
+
+/* Message chatbot */
+
+.bot-message{
+
+    background:#eeeeee;
+
+    padding:8px;
+
+    margin:8px;
+
+    border-radius:10px;
+
+}
+
+
+
+/* Zone saisie */
+
+.chatbot-input{
+
+    display:flex;
+
+    padding:10px;
+
+}
+
+
+.chatbot-input input{
+
+    flex:1;
+
+    padding:8px;
+
+}
+
+
+.chatbot-input button{
+
+    padding:8px;
+
+}
+.user-message{
+
+    background:#d8ecff;
+
+    padding:10px;
+
+    margin:10px;
+
+    border-radius:15px;
+
+    text-align:right;
+
+    max-width:80%;
+
+    margin-left:auto;
+
+}
+
+
+.bot-message{
+
+    background:#eeeeee;
+
+    padding:10px;
+
+    margin:10px;
+
+    border-radius:15px;
+
+    text-align:left;
+
+    max-width:80%;
+
+}
