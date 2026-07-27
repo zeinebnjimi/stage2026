@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/users";
+const API_URL = "https://stage2026.onrender.com/api/users";
 
 
 
